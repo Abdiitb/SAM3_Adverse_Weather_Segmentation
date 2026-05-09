@@ -1,0 +1,15 @@
+results/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.env
+.env.*
+venv/
+*.egg-info/
+dist/
+build/
+*.egg

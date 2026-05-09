@@ -1,0 +1,15 @@
+# SAM3 App requirements
+# Install with:  pip install -r sam3_app/requirements.txt
+
+# SAM3 core (install from repo root: pip install -e .)
+# sam3
+
+# App
+gradio>=4.0.0
+torch>=2.0.0
+torchvision
+numpy
+Pillow
+opencv-python
+huggingface_hub
+iopath
